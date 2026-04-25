@@ -1,5 +1,3 @@
-# ActiveCipherStorage Wiki
-
 ActiveCipherStorage is a Ruby gem for Rails Active Storage encryption and decryption. It encrypts files before storage, decrypts them on read, and supports AWS S3, streaming downloads, multipart uploads, AES-256-GCM envelope encryption, AWS KMS, and custom key providers.
 
 ## Start Here

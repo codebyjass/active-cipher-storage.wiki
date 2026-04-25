@@ -1,5 +1,3 @@
-# Key Management and Rotation
-
 ActiveCipherStorage uses envelope encryption.
 
 Each file is encrypted with a random data encryption key. That data key is wrapped by a provider and stored in the encrypted file header. The provider can be an environment-variable master key, AWS KMS, or a custom implementation.

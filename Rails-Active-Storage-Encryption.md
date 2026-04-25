@@ -1,5 +1,3 @@
-# Rails Active Storage Encryption
-
 ActiveCipherStorage provides transparent encryption and decryption for Rails Active Storage attachments.
 
 Application code can keep using normal Active Storage APIs such as `has_one_attached`, `attach`, and `download`. The storage service encrypts bytes before they are written to storage and decrypts them when they are read.

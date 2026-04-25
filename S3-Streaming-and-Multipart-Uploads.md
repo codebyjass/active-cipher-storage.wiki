@@ -1,5 +1,3 @@
-# S3 Streaming and Multipart Uploads
-
 ActiveCipherStorage supports encrypted S3 workflows outside Rails Active Storage.
 
 Use the S3 adapter when you want a Ruby service object, job, or API endpoint to encrypt files before uploading them to S3 and decrypt files when downloading or streaming them.
